@@ -1,57 +1,27 @@
 ```
-# Database
-reviveai.db
-
-# Environment
-.env
-.env.local
-.env.*
+# Next.js
+.next/
+out/
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-env/
-ENV/
+node_modules/
 
-# Build and distribution artifacts
-build/
+# Environment variables
+.env.local
+.env
+
+# Build outputs
 dist/
-*.egg
-*.egg-info/
-*.so
-*.whl
+build/
 
 # Logs
 *.log
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# Testing
-.coverage
-htmlcov/
-.coverage.*
-.nosetests.xml
-coverage.xml
-*.cover
-.hypothesis/
-.pytest_cache/
-
 # IDE
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
+
+# OS
+.DS_Store
+Thumbs.db
 ```
