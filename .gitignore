@@ -1,21 +1,59 @@
-# Environment variables
-backend/.env
-frontend/.env.local
+```
+# Dependencies
+reviveai/
 
 # Python
 __pycache__/
 *.py[cod]
-.venv/
-venv/
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
-# Node
-frontend/node_modules/
-frontend/.next/
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+.ENV/
 
 # IDE
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Temporary files
+*.tmp
 .DS_Store
 Thumbs.db
+```
